@@ -1,4 +1,1 @@
-    Checking reactangle v0.1.0 (C:\Users\abhi1\Desktop\Work\Development\Rust\Learning\reactangle)
-error: could not compile `reactangle` (bin "reactangle") due to 1 previous error; 1 warning emitted
-warning: build failed, waiting for other jobs to finish...
-error: could not compile `reactangle` (bin "reactangle" test) due to 1 previous error; 1 warning emitted
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.02s
