@@ -1,0 +1,8 @@
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Checking largest_in_array v0.1.0 (C:\Users\abhi1\Desktop\Work\Development\Rust\Learning\largest_in_array)
+error: could not compile `largest_in_array` (bin "largest_in_array" test) due to 1 previous error
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `largest_in_array` (bin "largest_in_array") due to 1 previous error
